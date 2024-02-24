@@ -25,7 +25,14 @@ After working tree clean,
 
         git staus
 
- Your branch is up to data with ‘origin/main’,
+
+Your branch is up to data with ‘origin/main’,
+
+
+![Screenshot from 2024-02-24 12-22-21](https://github.com/Sameekshapu/git_practice1/assets/109358747/782fbcdd-8cad-4a98-95e3-2dd09bbd40ba)
+
+
+
       
       git log - -patch -1   
              Or
