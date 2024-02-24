@@ -18,10 +18,12 @@ Welcome to the git_practice1 wiki!
 
 
 After working tree clean,
-      git log
+
+         git log
 
  Create <github repo name>
-      git staus
+
+        git staus
 
  Your branch is up to data with ‘origin/main’,
       
@@ -30,7 +32,9 @@ After working tree clean,
       git -p -1
 
 
-3) vim <git file name> i. E. vim first_git
+3) vim <git file name> i. E.
+
+         vim first_git
 
  Keep in INSERT MODE (click on ‘I’) 
 
@@ -43,9 +47,15 @@ Changes not staged for commit:
 .
   Modifies: first_git
 
-4)git add first_git
+4)    
+      
+       git add first_git
 
-5) git status
+5)
+
+        git status
+
+
    Modified : first_git
 
 
