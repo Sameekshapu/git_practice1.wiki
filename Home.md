@@ -65,6 +65,8 @@ Changes not staged for commit:
 
    Modified : first_git
 
+![Screenshot from 2024-02-24 14-31-59](https://github.com/Sameekshapu/git_practice1/assets/109358747/b766f170-c997-4492-bfe4-b2c1138a3496)
+
 
 
 
